@@ -1,0 +1,21 @@
+# Build e pacchetti
+/build/
+/dist/
+*.love
+
+# Configurazioni riservate
+.env
+.env.*
+!.env.example
+
+# Temporanei e log
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# File locali del sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
